@@ -1,0 +1,14 @@
+{
+  "name": "feishu-web-sender",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Minimal single-page tool that sends a text message to a Feishu group through a custom bot webhook.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/*.test.js"
+  }
+}

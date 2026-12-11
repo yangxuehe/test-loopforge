@@ -1,0 +1,11 @@
+# Credentials must never be committed
+.env
+.env.*
+!.env.example
+
+# Dependencies (none at runtime, but keep the repo clean)
+node_modules/
+
+# Logs and editor/OS noise
+*.log
+.DS_Store
